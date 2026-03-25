@@ -1,0 +1,145 @@
+ * {
+                font-family: 'Orbitron', sans-serif;
+            }
+
+body {
+    background-image: linear-gradient(rgba(255, 0, 0, 0.041), rgba(0, 0, 0, 0.034)), url('https://i.pinimg.com/1200x/2d/92/6a/2d926adc4cac4036a8aa716ece1aee59.jpg');     /* 1. Define a imagem de fundo */
+    background-repeat: repeat-x;    
+    background-attachment: scroll;    
+    background-position: center center; 
+    background-size: contain; 
+    min-height: 100vh; 
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
+    -webkit-font-smoothing: antialiased; 
+}            
+        .container:hover > :not(:hover){
+                opacity: .4;
+                filter:blur(3px);
+                color: #0000007a;
+                transform: scale(0.9);
+        }
+        .card-hi {
+            
+            background-color: rgb(223, 31, 31); 
+            border: 0.8px solid white;               
+           
+            width: 200px;         
+            padding: 15px;        
+            position: absolute;  
+            top: 20%;            
+            left: 18%;           
+         
+            border-radius: 3.50%;  
+            color: white;         
+                text-align: justify;
+                text-justify: none;
+                text-align-last: justify;
+                letter-spacing: -0.5px;
+                line-height: 1.4;   
+                    transition: .2s;
+                    cursor: pointer;
+        }
+        .card {
+                border: 1px solid rgba(255, 255, 255, 0.2);
+                background-image: 
+                        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://i.pinimg.com/1200x/d8/03/a9/d803a9de7b6dc50cc429c46dfa60a7a0.jpg'); 
+                background-position: center center;
+                background-repeat: no-repeat;
+                    backdrop-filter: blur(10px);          
+                    background-size: cover;
+                    position: absolute;  
+                        top: 50%;            
+                        left: 63%;           
+                        width: 300px;
+                        padding: 15px;
+                    border-radius: 3.50%;  
+                    color: white;         
+                            text-align: justify;
+                            text-justify: none;
+                            text-align-last: justify;
+                            letter-spacing: -0.5px;
+                            line-height: 1.4;               
+                box-shadow: 0 8px 32px 0 rgba(255, 0, 0, 0.37); 
+                                transition: .35s;
+                                cursor: pointer;
+            }
+            .btn-interativo {
+                width: 100%; 
+                display: block;     
+                border: none;
+                outline: none;
+                cursor: pointer; 
+                                    
+                background-color: rgb(223, 31, 31); 
+                color: white;
+                padding: 15px 0;           
+                box-sizing: border-box;
+                text-transform: uppercase; 
+                font-weight: bold;
+                letter-spacing: 2px;
+                display: flex;
+                justify-content: center; 
+                align-items: center;     
+                width: 100%;
+                    
+                border-radius: 4px;
+                border-width: 10px;
+               
+                transition: all 0.3s ease;
+            }
+           
+            .btn-interativo:hover {
+                background-color: white;
+                color: #e60000;
+                box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+            }
+
+           
+                h1, h2 {
+                font-weight: 700;       
+                text-transform: uppercase; 
+                letter-spacing: 3px;     
+            }
+
+            .typing-animation {
+                overflow: hidden; 
+                border-right: 3px solid #ff0000;
+                white-space: nowrap; 
+                width: 0; 
+                animation: 
+                    typing 1s steps(12, end) forwards, 
+                    blink-caret .75s step-end infinite; 
+            }
+
+            
+            @keyframes typing {
+                from { width: 0 }
+                to { width: 100% }
+            }
+
+          
+            @keyframes blink-caret {
+                from, to { border-color: transparent }
+                50% { border-color: #ff0000 }
+            }
+            .floating-card {
+    animation: float 1.8s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-15px); 
+    }
+    100% {
+        transform: translateY(0px); 
+    }
+}
+                .delay-1 { 
+    animation-delay: 0.3s !important; 
+}
+
